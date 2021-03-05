@@ -198,7 +198,7 @@ go1(delay(100, 5), console.log); // 에러남
 ```
 
 위 `go1`을 다음과 같이 수정할 수 있다. 
-```
+```JS
 const go1 = (a, f) => a instanceof Promsie ? a.then(f) : f(a); // a가 프로미스이면 then(f)를, 그렇지 않으면 f(a)를 반환 
 ```
 
