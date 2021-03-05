@@ -166,7 +166,7 @@ f(g(x)) = g(x)
 ```js
 const fg = x => Promise.resolve(x).then(g).then(f);
 
-fg(1).then(console.log); // 정상적으로 동작
+fg(1).then(console.log); // 4 (정상적으로 동작)
 fg("에러닷").catch(_ => "에러야...").then(console.log); // "에러야..." 출력 
 ```
 
